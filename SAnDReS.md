@@ -11,7 +11,7 @@ SAnDReS 2.0 brings together advanced tools for protein-ligand docking simulation
 
 <P>&nbsp;</P>
 <B>References</B>  
-<P>  
+
 Bitencourt-Ferreira G, de Azevedo WF Jr. SAnDReS: A Computational Tool for Docking. Methods Mol Biol. 2019; 2053: 51–65.   [PubMed](https://pubmed.ncbi.nlm.nih.gov/31452098/)  
 
 Bitencourt-Ferreira G, de Azevedo WF Jr. Machine Learning to Predict Binding Affinity. Methods Mol Biol. 2019; 2053: 251–273.   [PubMed](https://pubmed.ncbi.nlm.nih.gov/31452110/)
@@ -51,4 +51,3 @@ Veríssimo GC, Serafim MSM, Kronenberger T, Ferreira RS, Honorio KM, Maltarollo 
 Wang C, Zhang Y. Improving scoring-docking-screening powers of protein-ligand scoring functions using random forest. J Comput Chem. 2017; 38(3): 169–177.   [PubMed](https://pubmed.ncbi.nlm.nih.gov/27859414/)
 
 Xavier MM, Heck GS, de Avila MB, Levin NM, Pintro VO, Carvalho NL, Azevedo WF Jr. SAnDReS a Computational Tool for Statistical Analysis of Docking Results and Development of Scoring Functions. Comb Chem High Throughput Screen. 2016; 19(10): 801–812.   [PubMed](https://pubmed.ncbi.nlm.nih.gov/27686428/)
-</P>
