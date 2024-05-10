@@ -5,8 +5,7 @@ SAnDReS 2.0 brings together advanced tools for protein-ligand docking simulation
 <P>&nbsp;</P>
 
 <p><img src="https://azevedolab.net/resources/sandres_2024_CASF-2026_ki_A.png" width="400" >
-<img src="https://azevedolab.net/resources/sandres_2024_CASF-2026_ki_B.png" width="400">
-</p>
+<img src="https://azevedolab.net/resources/sandres_2024_CASF-2026_ki_B.png?timestamp=1715283698409" width="400" ></p>
 <p style="color: #24292f;"><em>A) Predictive performance using DOME (<a href="https://pubmed.ncbi.nlm.nih.gov/34316068/" title="Walsh I, Fishman D, Garcia-Gasulla D, Titma T, Pollastri G; ELIXIR Machine Learning Focus Group; Harrow J, Psomopoulos FE, Tosatto SCE. DOME: recommendations for supervised machine learning validation in biology. Nat Methods. 2021 Oct;18(10):1122-1127. doi: 10.1038/s41592-021-01205-4. " target="_blank" style="color: #727969;" rel="noopener">Walsh et al., 2021</a>) strategy (r2, rho, and EDOME). B) Scattering plot (Predicted pKi vs. Experimental pKi) for all docked structures in the CASF-2016 Ki test set.</em></p>
 
 <P>&nbsp;</P>
